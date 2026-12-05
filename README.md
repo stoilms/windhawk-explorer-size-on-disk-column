@@ -11,9 +11,9 @@ A [Windhawk](https://windhawk.net/) mod that adds a **Size on disk** column to F
 
 ## Installation
 
-Once the mod is accepted into the Windhawk catalogue, install it from Windhawk's **Explore** tab by searching for "Size on disk".
+The mod has been accepted into the official [Windhawk mods gallery](https://windhawk.net/mods/explorer-size-on-disk-column) and can be installed directly from Windhawk's **Explore** tab by searching for `"Size on disk"`.
 
-To install it manually, open Windhawk, choose **Create a new mod**, replace the template with the contents of [`explorer-size-on-disk-column.wh.cpp`](explorer-size-on-disk-column.wh.cpp), then click **Compile** and **Enable**.
+To install it manually instead, open Windhawk, choose **Create a new mod**, replace the template with the contents of [`explorer-size-on-disk-column.wh.cpp`](explorer-size-on-disk-column.wh.cpp), then click **Compile** and **Enable**.
 
 ## Usage
 
